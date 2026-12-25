@@ -1,7 +1,13 @@
-# Speaker enclosure, concept 1
+# Speaker enclosure, concept 2
 
-Concept only. Nothing here is ready to fabricate. Overall size 275 x 130 x 120 mm, plus 6 mm feet.
+Concept only. Nothing here is ready to fabricate. Overall size 275 x 136 x 109 mm (width, height, depth), plus 6 mm feet.
 Live 3D model: https://claude.ai/artifact/GujN4gTPCb5i8Y1L7tq6Vv
+
+Changes from concept 1: no grille, so the drivers are fully exposed, with a flat off-white front, light grey ends and orange mute button and feet. The concept 1 STEP and pictures are kept for comparison.
+
+- The drivers sit 1.2 mm behind the front face. Nothing protects the cones.
+- A 1 mm gap between each driver rim and the front sheet needs a thin foam ring, so the metal cannot buzz.
+- Four M3 x 12 screws on the front hold the wrap. The rest are M3 x 8.
 
 ## Parts
 
@@ -27,7 +33,7 @@ Calculated for one driver at 5 W into 8 ohm, no stuffing, half space:
 | Net volume per driver | $Q_{tc}$ | Peak | $f_3$ | Peak travel at 5 W |
 |---|---|---|---|---|
 | 0.93 L | 1.17 | +1.9 dB | 107 Hz | 2.7 mm |
-| **1.23 L (this concept)** | **1.09** | **+1.5 dB** | **102 Hz** | **2.95 mm** |
+| **1.24 L (this concept)** | **1.09** | **+1.5 dB** | **102 Hz** | **2.95 mm** |
 | 1.7 L | 1.02 | +1.1 dB | 98 Hz | 3.2 mm |
 | 1.9 L | 1.00 | +1.0 dB | 97 Hz | 3.3 mm |
 
